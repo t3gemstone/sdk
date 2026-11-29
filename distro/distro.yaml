@@ -97,6 +97,13 @@ actions:
     script: scripts/all/setup-ubuntu.sh {{ $suite }}
 {{ end }}
 
+{{ if eq $base "debian" }}
+  - action: run
+    description: Add Debian updates and security sources
+    chroot: true
+    script: scripts/all/setup-debian.sh {{ $suite }}
+{{ end }}
+
   - action: recipe
     description: Install common base packages
     recipe: distro-base.yaml
