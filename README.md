@@ -1,10 +1,6 @@
 <p align="center">
-    <picture>
-        <source media="(prefers-color-scheme: dark)" srcset=".meta/logo-dark.png" width="40%" />
-        <source media="(prefers-color-scheme: light)" srcset=".meta/logo-light.png" width="40%" />
-        <img alt="T3 Foundation" src=".meta/logo-light.png" width="40%" />
-    </picture>
-</p>
+<img width="800" height="200" alt="t3-foundation-gemstone-project-logo" src="https://github.com/user-attachments/assets/d66a5782-0bf9-40cb-89e6-ad54b52a5c22" />
+
 
 # T3 Gemstone SDK
 
